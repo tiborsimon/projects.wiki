@@ -35,3 +35,38 @@ The __Project Selector Window__ will appear if the current path is
 - in the __Projects Home__ root directory
 
 The __Projects Home__ directory's path is loaded from the __Projects Config File__ (```~/.prc```) located in the users home directory. The default path is ```~/projects```.
+
+## UC02 - Initializing freshly cloned project
+
+[![UseCaseStatus](https://img.shields.io/badge/status-work_in_progress-yellow.svg)]()
+
+User wants to initialize the cloned project with the most minimal effort. It would be nice if the external library import and installation, initial compilation and test suite running can be triggered with one command.
+
+## UC03 - Getting high level documentation about the prokject and the commands
+
+[![UseCaseStatus](https://img.shields.io/badge/status-work_in_progress-yellow.svg)]()
+
+## UC04 - Quick overview of the available commands
+
+[![UseCaseStatus](https://img.shields.io/badge/status-work_in_progress-yellow.svg)]()
+
+## UC05 - One command multiple alternatives (shortenings)
+
+[![UseCaseStatus](https://img.shields.io/badge/status-work_in_progress-yellow.svg)]()
+
+## UC06 - Command dependencies
+
+[![UseCaseStatus](https://img.shields.io/badge/status-work_in_progress-yellow.svg)]()
+
+## UC07 - Global variables across all scripts
+
+[![UseCaseStatus](https://img.shields.io/badge/status-work_in_progress-yellow.svg)]()
+
+## UC08 - Namespace in Projectfiles
+
+[![UseCaseStatus](https://img.shields.io/badge/status-work_in_progress-yellow.svg)]()
+
+## UC09 - Customizable recursive walk order with continue and ignore option
+
+[![UseCaseStatus](https://img.shields.io/badge/status-work_in_progress-yellow.svg)]()
+
