@@ -42,7 +42,7 @@ The __Projects Home__ directory's path is loaded from the __Projects Config File
 
 User wants to initialize the cloned project with the most minimal effort. It would be nice if the external library import and installation, initial compilation and test suite running can be triggered with one command.
 
-## UC03 - Getting high level documentation about the prokject and the commands
+## UC03 - Getting high level documentation about the project and the commands
 
 [![UseCaseStatus](https://img.shields.io/badge/status-work_in_progress-yellow.svg)]()
 
@@ -58,15 +58,19 @@ User wants to initialize the cloned project with the most minimal effort. It wou
 
 [![UseCaseStatus](https://img.shields.io/badge/status-work_in_progress-yellow.svg)]()
 
-## UC07 - Global variables across all scripts
+## UC07 - Getting high level documentation about the project and the commands
 
 [![UseCaseStatus](https://img.shields.io/badge/status-work_in_progress-yellow.svg)]()
 
-## UC08 - Namespace in Projectfiles
+## UC08 - Global variables across all scripts
 
 [![UseCaseStatus](https://img.shields.io/badge/status-work_in_progress-yellow.svg)]()
 
-## UC09 - Customizable recursive walk order with continue and ignore option
+## UC09 - Namespace in Projectfiles
+
+[![UseCaseStatus](https://img.shields.io/badge/status-work_in_progress-yellow.svg)]()
+
+## UC10 - Customizable recursive walk order with continue and ignore option
 
 [![UseCaseStatus](https://img.shields.io/badge/status-work_in_progress-yellow.svg)]()
 
