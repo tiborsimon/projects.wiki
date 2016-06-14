@@ -10,9 +10,9 @@ Abbreviations
 - __Fuzzy Search__ - search mechanism that tries to provide the closest match result to the input keyword
 - __Smart Index Selection__ - selects the first unambiguous decimal input
 
-## UC01 - Navigating to a project from anywhere <span style="float: right;">[![UseCaseStatus](https://img.shields.io/badge/status-work_in_progress-yellow.svg)]()</span>
+## UC01 - Navigating to a project from anywhere
 
-
+[![UseCaseStatus](https://img.shields.io/badge/status-work_in_progress-yellow.svg)]()
 
 User decides to work on a project, but the current path isn't the desired project's path.
 
